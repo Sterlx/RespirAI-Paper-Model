@@ -1,0 +1,89 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Model checkpoints and training outputs
+checkpoints/*.pth
+checkpoints/*.pt
+checkpoints/training_history.json
+!checkpoints/.gitkeep
+
+# Logs
+logs/
+*.log
+
+# Results
+results/figures/*.png
+results/figures/*.jpg
+results/logs/*.txt
+!results/.gitkeep
+
+# Pretrained models (too large for git)
+pretrained_models/*.pth
+pretrained_models/*.pt
+pretrained_models/audioset_*.pth
+pretrained_models/wav2vec2-base-960h/*.safetensors
+pretrained_models/wav2vec2-base-960h/*.bin
+!pretrained_models/.gitkeep
+!pretrained_models/wav2vec2-base-960h/config.json
+
+# Dataset (too large for git)
+data/ICBHI2017/
+data/SPRSound/
+!data/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# pytest
+.pytest_cache/
+.coverage
+htmlcov/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
